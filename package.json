@@ -1,0 +1,18 @@
+{
+  "name": "bio-danielle-nogueira",
+  "version": "1.0.0",
+  "description": "Bio de Danielle Nogueira - Digital Mulheres de Fé e Prompts Exclusivos Studio IA",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "bio",
+    "landing-page",
+    "danielle-nogueira",
+    "mulheres-de-fe",
+    "studio-ia"
+  ],
+  "author": "Danielle Nogueira",
+  "license": "MIT"
+}
